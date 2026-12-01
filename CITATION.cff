@@ -13,7 +13,7 @@ authors:
     given-names: Francesco
     affiliation: "University of Toronto, Toronto, Canada"
 # Add further co-authors here (family-names / given-names / affiliation / orcid)
-repository-code: "https://github.com/OphthoImageTools/OphthoImageTools"
+repository-code: "https://github.com/carregnitoOCT/octa-care-restoration"
 keywords:
   - optical coherence tomography angiography
   - deep learning
