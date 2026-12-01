@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Deep-learning restoration of single-acquisition OCTA images: training configuration and evaluation code"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+authors:
+  - family-names: Carreño
+    given-names: Ester
+    affiliation: "Hospital Universitario La Paz, Madrid, Spain"
+    orcid: "https://orcid.org/0000-0002-0055-9547"
+  - family-names: Pichi
+    given-names: Francesco
+    affiliation: "University of Toronto, Toronto, Canada"
+# Add further co-authors here (family-names / given-names / affiliation / orcid)
+repository-code: "https://github.com/OphthoImageTools/OphthoImageTools"
+keywords:
+  - optical coherence tomography angiography
+  - deep learning
+  - image restoration
+  - CARE
