@@ -91,7 +91,7 @@ intervals, and figures) are written to `results/`.
 ## Citation
 
 If you use this code, please cite the article above and this software record
-(DOI: 10.5281/zenodo.XXXXXXX). Citation metadata are provided in `CITATION.cff`.
+(DOI: 10.5281/zenodo.24757850). Citation metadata are provided in `CITATION.cff`.
 
 ## License
 
